@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-apish",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "API.SH node for n8n: public web data from around 1,000 websites as clean JSON: search engines, social media, e-commerce, real estate, jobs, travel, news and sports (Google, Amazon, TikTok, Zillow, LinkedIn and more).",
   "keywords": [
     "n8n-community-node-package",
@@ -25,7 +25,7 @@
   ],
   "scripts": {
     "generate": "node ../generate.mjs",
-    "build": "rm -rf dist && tsc && cp nodes/Apish/apish.svg dist/nodes/Apish/ && cp credentials/apish.svg dist/credentials/",
+    "build": "rm -rf dist && tsc && cp nodes/Apish/apish.svg dist/nodes/Apish/ && cp nodes/Apish/apish.svg dist/nodes/Apish/v1/ && cp nodes/Apish/apish.svg dist/nodes/Apish/v2/ && cp credentials/apish.svg dist/credentials/",
     "test": "node test/unit.cjs",
     "prepublishOnly": "npm run build && npm test",
     "lint": "eslint nodes credentials package.json"

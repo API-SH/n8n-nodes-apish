@@ -1,6 +1,6 @@
 # n8n-nodes-apish
 
-The [API.SH](https://api.sh) node for [n8n](https://n8n.io): public web data from around 1,000 websites (search engines, social media, e-commerce, real estate, jobs, travel, news and sports: Google, Amazon, TikTok, Zillow and more) as clean JSON, inside your workflows. One node, one credential, thousands of endpoints.
+The [API.SH](https://api.sh) node for [n8n](https://n8n.io): public web data from around 1,000 websites (search engines, social media, e-commerce, real estate, jobs, travel, news and sports: Google, Amazon, TikTok, Zillow and more) as clean JSON, inside your workflows. One node, one credential, 5,950+ endpoints.
 
 ## Install
 
@@ -9,7 +9,7 @@ The [API.SH](https://api.sh) node for [n8n](https://n8n.io): public web data fro
 
 ## Credentials
 
-1. Sign up at [app.api.sh](https://app.api.sh) (100 free credits every month) and create an API key under **API keys**.
+1. Sign up at [app.api.sh](https://app.api.sh) (1,000 free credits every month) and create an API key under **API keys**.
 2. In n8n, add an **API.SH API** credential and paste the key. n8n checks it against `GET https://api.api.sh/v1/account`.
 
 The key is sent in the `x-api-key` header to `https://api.api.sh` only.

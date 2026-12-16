@@ -53,6 +53,8 @@ export class ApishV1 implements INodeType {
   constructor(baseDescription: INodeTypeBaseDescription) {
     this.description = {
       ...baseDescription,
+      // n8n's verification needs the icon on each versioned node (0.4.0 review, 12 Nov 2026)
+      icon: "file:apish.svg",
       version: 1,
       defaults: { name: "API.SH" },
       inputs: [NodeConnectionTypes.Main],
