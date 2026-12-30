@@ -1,6 +1,6 @@
 # Public repository github.com/API-SH/n8n-nodes-apish.
 # Publishes to npm with provenance when a version tag (v*) is pushed, using npm trusted publishing
-# (no token stored here: npmjs.com → package → Settings → Trusted publishing → GitHub Actions, API-SH / n8n-nodes-apish / publish.yml).
+# (no token stored here: set up under the package's trusted publishing settings on npmjs.com, workflow publish.yml).
 name: publish
 on:
   push:
